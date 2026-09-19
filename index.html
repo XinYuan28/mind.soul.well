@@ -12,8 +12,7 @@
         <!--Google Fonts-->
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    
+        <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
         <!--Icons-->
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     </head>
@@ -31,7 +30,7 @@
         <!--HERO SECTION-->
         <div class="hero-section">
             <div class="heroTitle">
-                <strong class="hero-name">mind<em>.</em>soul<em>.</em>well</strong>
+                <p class="hero-name">mind<em>.</em>soul<em>.</em>well</p>
                 <span class="tagline">A member of Maitress Living Global</span>
                 <div class="hero-btn">
                     <a class="hero-about-btn" href="aboutUs.html">Learn More About Us</a>
@@ -81,6 +80,11 @@
                     </p>
                 </div>
             </div>
+            <p>&copy; <span id="year"></span> mind.soul.well. All rights reserved.</p>
         </footer>
+
+        <script>
+            document.getElementById("year").textContent = new Date().getFullYear();
+        </script>
     </body>
 </html>
